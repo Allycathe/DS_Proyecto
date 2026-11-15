@@ -1883,3 +1883,207 @@
 2026-11-14 04:43:24 FIN: 95494 elementos en 98 comunas
 2026-11-14 04:43:35 Guardado: datos_comunas/features_comunas.gpkg datos_comunas/features_comunas.csv datos_comunas/resumen_conteos.csv dataset/raw/dataset_comunas.csv
 2026-11-14 12:12:52 Guardado: datos_comunas/features_comunas.gpkg datos_comunas/features_comunas.csv datos_comunas/resumen_conteos.csv dataset/raw/dataset_comunas.csv
+2026-11-14 21:27:02 99 comunas: 98 con caché vigente, 1 por descargar
+2026-11-14 21:27:02    pendiente: Punta Arenas (sin caché)
+2026-11-14 21:27:02 (1/99) Las Condes
+2026-11-14 21:27:02 [caché] Las Condes (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 21:27:02 (2/99) Vitacura
+2026-11-14 21:27:03 [caché] Vitacura (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 21:27:03 (3/99) Providencia
+2026-11-14 21:27:03 [caché] Providencia (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 21:27:03 (4/99) Ñuñoa
+2026-11-14 21:27:03 [caché] Ñuñoa (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 21:27:03 (5/99) Lo Barnechea
+2026-11-14 21:27:03 [caché] Lo Barnechea (vigente)
+2026-11-14 21:27:03 (6/99) La Reina
+2026-11-14 21:27:03 [caché] La Reina (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 21:27:03 (7/99) Santiago
+2026-11-14 21:27:03 [caché] Santiago (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 21:27:03 (8/99) San Miguel
+2026-11-14 21:27:03 [caché] San Miguel (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 21:27:03 (9/99) Huechuraba
+2026-11-14 21:27:03 [caché] Huechuraba (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 21:27:03 (10/99) Colina
+2026-11-14 21:27:03 [caché] Colina (vigente)
+2026-11-14 21:27:03 (11/99) Maipú
+2026-11-14 21:27:03 [caché] Maipú (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 21:27:03 (12/99) Peñalolén
+2026-11-14 21:27:03 [caché] Peñalolén (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 21:27:03 (13/99) Independencia
+2026-11-14 21:27:03 [caché] Independencia (vigente)
+2026-11-14 21:27:03 (14/99) La Cisterna
+2026-11-14 21:27:03 [caché] La Cisterna (vigente)
+2026-11-14 21:27:03 (15/99) Recoleta
+2026-11-14 21:27:03 [caché] Recoleta (vigente)
+2026-11-14 21:27:03 (16/99) Estación Central
+2026-11-14 21:27:03 [caché] Estación Central (vigente)
+2026-11-14 21:27:03 (17/99) Macul
+2026-11-14 21:27:03 [caché] Macul (vigente)
+2026-11-14 21:27:03 (18/99) La Florida
+2026-11-14 21:27:03 [caché] La Florida (vigente)
+2026-11-14 21:27:03 (19/99) Pudahuel
+2026-11-14 21:27:03 [caché] Pudahuel (vigente)
+2026-11-14 21:27:03 (20/99) Cerrillos
+2026-11-14 21:27:03 [caché] Cerrillos (vigente)
+2026-11-14 21:27:03 (21/99) Quinta Normal
+2026-11-14 21:27:03 [caché] Quinta Normal (vigente)
+2026-11-14 21:27:03 (22/99) San Joaquín
+2026-11-14 21:27:03 [caché] San Joaquín (vigente)
+2026-11-14 21:27:03 (23/99) Peñaflor
+2026-11-14 21:27:03 [caché] Peñaflor (vigente)
+2026-11-14 21:27:03 (24/99) Quilicura
+2026-11-14 21:27:03 [caché] Quilicura (vigente)
+2026-11-14 21:27:03 (25/99) Puente Alto
+2026-11-14 21:27:03 [caché] Puente Alto (vigente)
+2026-11-14 21:27:03 (26/99) Lampa
+2026-11-14 21:27:03 [caché] Lampa (vigente)
+2026-11-14 21:27:03 (27/99) Renca
+2026-11-14 21:27:03 [caché] Renca (vigente)
+2026-11-14 21:27:03 (28/99) Buin
+2026-11-14 21:27:03 [caché] Buin (vigente)
+2026-11-14 21:27:03 (29/99) San Bernardo
+2026-11-14 21:27:03 [caché] San Bernardo (vigente)
+2026-11-14 21:27:03 (30/99) Paine
+2026-11-14 21:27:03 [caché] Paine (vigente)
+2026-11-14 21:27:03 (31/99) Conchalí
+2026-11-14 21:27:03 [caché] Conchalí (vigente)
+2026-11-14 21:27:03 (32/99) Lo Prado
+2026-11-14 21:27:03 [caché] Lo Prado (vigente)
+2026-11-14 21:27:03 (33/99) Padre Hurtado
+2026-11-14 21:27:03 [caché] Padre Hurtado (vigente)
+2026-11-14 21:27:03 (34/99) Pedro Aguirre Cerda
+2026-11-14 21:27:03 [caché] Pedro Aguirre Cerda (vigente)
+2026-11-14 21:27:03 (35/99) La Granja
+2026-11-14 21:27:03 [caché] La Granja (vigente)
+2026-11-14 21:27:03 (36/99) El Bosque
+2026-11-14 21:27:03 [caché] El Bosque (vigente)
+2026-11-14 21:27:03 (37/99) La Pintana
+2026-11-14 21:27:03 [caché] La Pintana (vigente)
+2026-11-14 21:27:03 (38/99) Melipilla
+2026-11-14 21:27:03 [caché] Melipilla (vigente)
+2026-11-14 21:27:03 (39/99) Lo Espejo
+2026-11-14 21:27:03 [caché] Lo Espejo (vigente)
+2026-11-14 21:27:03 (40/99) San Ramón
+2026-11-14 21:27:03 [caché] San Ramón (vigente)
+2026-11-14 21:27:03 (41/99) Cerro Navia
+2026-11-14 21:27:03 [caché] Cerro Navia (vigente)
+2026-11-14 21:27:03 (42/99) Talagante
+2026-11-14 21:27:03 [caché] Talagante (vigente)
+2026-11-14 21:27:03 (43/99) Concón
+2026-11-14 21:27:03 [caché] Concón (vigente)
+2026-11-14 21:27:03 (44/99) Concepción
+2026-11-14 21:27:03 [caché] Concepción (vigente)
+2026-11-14 21:27:03 (45/99) Machalí
+2026-11-14 21:27:04 [caché] Machalí (vigente)
+2026-11-14 21:27:04 (46/99) Chiguayante
+2026-11-14 21:27:04 [caché] Chiguayante (vigente)
+2026-11-14 21:27:04 (47/99) Viña del Mar
+2026-11-14 21:27:04 [caché] Viña del Mar (vigente)
+2026-11-14 21:27:04 (48/99) Rancagua
+2026-11-14 21:27:04 [caché] Rancagua (vigente)
+2026-11-14 21:27:04 (49/99) San Pedro de la Paz
+2026-11-14 21:27:04 [caché] San Pedro de la Paz (vigente)
+2026-11-14 21:27:04 (50/99) Maule
+2026-11-14 21:27:04 [caché] Maule (vigente)
+2026-11-14 21:27:04 (51/99) Valparaíso
+2026-11-14 21:27:04 [caché] Valparaíso (vigente)
+2026-11-14 21:27:04 (52/99) Puerto Varas
+2026-11-14 21:27:04 [caché] Puerto Varas (vigente)
+2026-11-14 21:27:04 (53/99) Temuco
+2026-11-14 21:27:04 [caché] Temuco (vigente)
+2026-11-14 21:27:04 (54/99) Chillán
+2026-11-14 21:27:04 [caché] Chillán (vigente)
+2026-11-14 21:27:04 (55/99) Villa Alemana
+2026-11-14 21:27:04 [caché] Villa Alemana (vigente)
+2026-11-14 21:27:04 (56/99) Talca
+2026-11-14 21:27:04 [caché] Talca (vigente)
+2026-11-14 21:27:04 (57/99) Coronel
+2026-11-14 21:27:04 [caché] Coronel (vigente)
+2026-11-14 21:27:04 (58/99) Iquique
+2026-11-14 21:27:04 [caché] Iquique (vigente)
+2026-11-14 21:27:04 (59/99) Quilpué
+2026-11-14 21:27:04 [caché] Quilpué (vigente)
+2026-11-14 21:27:04 (60/99) Talcahuano
+2026-11-14 21:27:04 [caché] Talcahuano (vigente)
+2026-11-14 21:27:04 (61/99) La Serena
+2026-11-14 21:27:04 [caché] La Serena (vigente)
+2026-11-14 21:27:04 (62/99) Hualpén
+2026-11-14 21:27:04 [caché] Hualpén (vigente)
+2026-11-14 21:27:04 (63/99) Puerto Montt
+2026-11-14 21:27:04 [caché] Puerto Montt (vigente)
+2026-11-14 21:27:04 (64/99) Lota
+2026-11-14 21:27:04 [caché] Lota (vigente)
+2026-11-14 21:27:04 (65/99) Tomé
+2026-11-14 21:27:04 [caché] Tomé (vigente)
+2026-11-14 21:27:04 (66/99) Alto Hospicio
+2026-11-14 21:27:04 [caché] Alto Hospicio (vigente)
+2026-11-14 21:27:04 (67/99) Coquimbo
+2026-11-14 21:27:04 [caché] Coquimbo (vigente)
+2026-11-14 21:27:04 (68/99) Penco
+2026-11-14 21:27:04 [caché] Penco (vigente)
+2026-11-14 21:27:04 (69/99) Padre Las Casas
+2026-11-14 21:27:04 [caché] Padre Las Casas (vigente)
+2026-11-14 21:27:04 (70/99) Chillán Viejo
+2026-11-14 21:27:04 [caché] Chillán Viejo (vigente)
+2026-11-14 21:27:04 (71/99) Punta Arenas
+2026-11-14 21:27:05 [ERROR] Punta Arenas: ValueError: Punta Arenas: área 35,653 km² (¿región/provincia?). Agregar una consulta en CONSULTA_ESPECIAL
+2026-11-14 21:27:05 (72/99) Rengo
+2026-11-14 21:27:05 [caché] Rengo (vigente)
+2026-11-14 21:27:05 (73/99) Coyhaique
+2026-11-14 21:27:05 [caché] Coyhaique (vigente)
+2026-11-14 21:27:05 (74/99) Valdivia
+2026-11-14 21:27:05 [caché] Valdivia (vigente)
+2026-11-14 21:27:05 (75/99) La Calera
+2026-11-14 21:27:05 [caché] La Calera (vigente)
+2026-11-14 21:27:05 (76/99) Calama
+2026-11-14 21:27:05 [caché] Calama (vigente)
+2026-11-14 21:27:05 (77/99) Curicó
+2026-11-14 21:27:05 [caché] Curicó (vigente)
+2026-11-14 21:27:05 (78/99) Los Andes
+2026-11-14 21:27:05 [caché] Los Andes (vigente)
+2026-11-14 21:27:05 (79/99) San Felipe
+2026-11-14 21:27:05 [caché] San Felipe (vigente)
+2026-11-14 21:27:05 (80/99) Antofagasta
+2026-11-14 21:27:05 [caché] Antofagasta (vigente)
+2026-11-14 21:27:05 (81/99) Copiapó
+2026-11-14 21:27:05 [caché] Copiapó (vigente)
+2026-11-14 21:27:05 (82/99) Villarrica
+2026-11-14 21:27:05 [caché] Villarrica (vigente)
+2026-11-14 21:27:05 (83/99) Linares
+2026-11-14 21:27:05 [caché] Linares (vigente)
+2026-11-14 21:27:05 (84/99) Castro
+2026-11-14 21:27:05 [caché] Castro (vigente)
+2026-11-14 21:27:05 (85/99) San Fernando
+2026-11-14 21:27:05 [caché] San Fernando (vigente)
+2026-11-14 21:27:05 (86/99) Osorno
+2026-11-14 21:27:05 [caché] Osorno (vigente)
+2026-11-14 21:27:05 (87/99) San Antonio
+2026-11-14 21:27:05 [caché] San Antonio (vigente)
+2026-11-14 21:27:05 (88/99) San Carlos
+2026-11-14 21:27:05 [caché] San Carlos (vigente)
+2026-11-14 21:27:05 (89/99) Constitución
+2026-11-14 21:27:05 [caché] Constitución (vigente)
+2026-11-14 21:27:05 (90/99) Ovalle
+2026-11-14 21:27:05 [caché] Ovalle (vigente)
+2026-11-14 21:27:05 (91/99) San Javier
+2026-11-14 21:27:05 [caché] San Javier (vigente)
+2026-11-14 21:27:05 (92/99) Arica
+2026-11-14 21:27:05 [caché] Arica (vigente)
+2026-11-14 21:27:05 (93/99) Limache
+2026-11-14 21:27:05 [caché] Limache (vigente)
+2026-11-14 21:27:06 (94/99) Quillota
+2026-11-14 21:27:06 [caché] Quillota (vigente)
+2026-11-14 21:27:06 (95/99) Molina
+2026-11-14 21:27:06 [caché] Molina (vigente)
+2026-11-14 21:27:06 (96/99) Los Ángeles
+2026-11-14 21:27:06 [caché] Los Ángeles (vigente)
+2026-11-14 21:27:06 (97/99) Angol
+2026-11-14 21:27:06 [caché] Angol (vigente)
+2026-11-14 21:27:06 (98/99) Vallenar
+2026-11-14 21:27:06 [caché] Vallenar (vigente)
+2026-11-14 21:27:06 (99/99) San Vicente
+2026-11-14 21:27:06 [caché] San Vicente (vigente)
+2026-11-14 21:27:06 Tiempo total: 0.1 min
+2026-11-14 21:27:06 Comunas con error (volver a ejecutar esta celda o revisar CONSULTA_ESPECIAL / CENTRO_URBANO): ['Punta Arenas']
+2026-11-14 21:27:06 FIN: 95494 elementos en 98 comunas
+2026-11-14 21:27:19 Guardado: datos_comunas/features_comunas.gpkg datos_comunas/features_comunas.csv datos_comunas/resumen_conteos.csv dataset/raw/dataset_comunas.csv
