@@ -1256,834 +1256,275 @@
 2026-11-14 01:52:16 (67/99) Coquimbo
 2026-11-14 01:52:20 [ERROR] Coquimbo: NameError: name 'imite' is not defined
 2026-11-14 01:52:20 (68/99) Penco
-2026-11-14 03:25:31 99 comunas: 60 con caché vigente, 39 por descargar
-2026-11-14 03:25:31    pendiente: Valparaíso (sin caché)
-2026-11-14 03:25:31    pendiente: Hualpén (sin caché)
-2026-11-14 03:25:31    pendiente: Puerto Montt (sin caché)
-2026-11-14 03:25:31    pendiente: Lota (sin caché)
-2026-11-14 03:25:31    pendiente: Tomé (sin caché)
-2026-11-14 03:25:31    pendiente: Alto Hospicio (sin caché)
-2026-11-14 03:25:31    pendiente: Coquimbo (sin caché)
-2026-11-14 03:25:31    pendiente: Penco (sin caché)
-2026-11-14 03:25:31    pendiente: Padre Las Casas (sin caché)
-2026-11-14 03:25:31    pendiente: Chillán Viejo (sin caché)
-2026-11-14 03:25:31    pendiente: Punta Arenas (sin caché)
-2026-11-14 03:25:31    pendiente: Rengo (sin caché)
-2026-11-14 03:25:31    pendiente: Coyhaique (sin caché)
-2026-11-14 03:25:31    pendiente: Valdivia (sin caché)
-2026-11-14 03:25:31    pendiente: La Calera (sin caché)
-2026-11-14 03:25:31    pendiente: Calama (sin caché)
-2026-11-14 03:25:31    pendiente: Curicó (sin caché)
-2026-11-14 03:25:31    pendiente: Los Andes (sin caché)
-2026-11-14 03:25:31    pendiente: San Felipe (sin caché)
-2026-11-14 03:25:31    pendiente: Antofagasta (sin caché)
-2026-11-14 03:25:31    pendiente: Copiapó (sin caché)
-2026-11-14 03:25:31    pendiente: Villarrica (sin caché)
-2026-11-14 03:25:31    pendiente: Linares (sin caché)
-2026-11-14 03:25:31    pendiente: Castro (sin caché)
-2026-11-14 03:25:31    pendiente: San Fernando (sin caché)
-2026-11-14 03:25:31    pendiente: Osorno (sin caché)
-2026-11-14 03:25:31    pendiente: San Antonio (sin caché)
-2026-11-14 03:25:31    pendiente: San Carlos (sin caché)
-2026-11-14 03:25:31    pendiente: Constitución (sin caché)
-2026-11-14 03:25:31    pendiente: Ovalle (sin caché)
-2026-11-14 03:25:31    pendiente: San Javier (sin caché)
-2026-11-14 03:25:31    pendiente: Arica (sin caché)
-2026-11-14 03:25:31    pendiente: Limache (sin caché)
-2026-11-14 03:25:31    pendiente: Quillota (sin caché)
-2026-11-14 03:25:31    pendiente: Molina (sin caché)
-2026-11-14 03:25:31    pendiente: Los Ángeles (sin caché)
-2026-11-14 03:25:31    pendiente: Angol (sin caché)
-2026-11-14 03:25:31    pendiente: Vallenar (sin caché)
-2026-11-14 03:25:31    pendiente: San Vicente (sin caché)
-2026-11-14 03:25:31 (1/99) Las Condes
-2026-11-14 03:25:31 [caché] Las Condes (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:25:31 (2/99) Vitacura
-2026-11-14 03:25:31 [caché] Vitacura (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:25:31 (3/99) Providencia
-2026-11-14 03:25:31 [caché] Providencia (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:25:31 (4/99) Ñuñoa
-2026-11-14 03:25:31 [caché] Ñuñoa (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:25:31 (5/99) Lo Barnechea
-2026-11-14 03:25:31 [caché] Lo Barnechea (vigente)
-2026-11-14 03:25:31 (6/99) La Reina
-2026-11-14 03:25:31 [caché] La Reina (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:25:31 (7/99) Santiago
-2026-11-14 03:25:31 [caché] Santiago (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:25:32 (8/99) San Miguel
-2026-11-14 03:25:32 [caché] San Miguel (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:25:32 (9/99) Huechuraba
-2026-11-14 03:25:32 [caché] Huechuraba (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:25:32 (10/99) Colina
-2026-11-14 03:25:32 [caché] Colina (vigente)
-2026-11-14 03:25:32 (11/99) Maipú
-2026-11-14 03:25:32 [caché] Maipú (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:25:32 (12/99) Peñalolén
-2026-11-14 03:25:32 [caché] Peñalolén (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:25:32 (13/99) Independencia
-2026-11-14 03:25:32 [caché] Independencia (vigente)
-2026-11-14 03:25:32 (14/99) La Cisterna
-2026-11-14 03:25:32 [caché] La Cisterna (vigente)
-2026-11-14 03:25:32 (15/99) Recoleta
-2026-11-14 03:25:32 [caché] Recoleta (vigente)
-2026-11-14 03:25:32 (16/99) Estación Central
-2026-11-14 03:25:32 [caché] Estación Central (vigente)
-2026-11-14 03:25:32 (17/99) Macul
-2026-11-14 03:25:32 [caché] Macul (vigente)
-2026-11-14 03:25:33 (18/99) La Florida
-2026-11-14 03:25:33 [caché] La Florida (vigente)
-2026-11-14 03:25:33 (19/99) Pudahuel
-2026-11-14 03:25:33 [caché] Pudahuel (vigente)
-2026-11-14 03:25:33 (20/99) Cerrillos
-2026-11-14 03:25:33 [caché] Cerrillos (vigente)
-2026-11-14 03:25:33 (21/99) Quinta Normal
-2026-11-14 03:25:33 [caché] Quinta Normal (vigente)
-2026-11-14 03:25:33 (22/99) San Joaquín
-2026-11-14 03:25:33 [caché] San Joaquín (vigente)
-2026-11-14 03:25:33 (23/99) Peñaflor
-2026-11-14 03:25:33 [caché] Peñaflor (vigente)
-2026-11-14 03:25:33 (24/99) Quilicura
-2026-11-14 03:25:33 [caché] Quilicura (vigente)
-2026-11-14 03:25:33 (25/99) Puente Alto
-2026-11-14 03:25:33 [caché] Puente Alto (vigente)
-2026-11-14 03:25:33 (26/99) Lampa
-2026-11-14 03:25:33 [caché] Lampa (vigente)
-2026-11-14 03:25:33 (27/99) Renca
-2026-11-14 03:25:33 [caché] Renca (vigente)
-2026-11-14 03:25:33 (28/99) Buin
-2026-11-14 03:25:33 [caché] Buin (vigente)
-2026-11-14 03:25:33 (29/99) San Bernardo
-2026-11-14 03:25:33 [caché] San Bernardo (vigente)
-2026-11-14 03:25:33 (30/99) Paine
-2026-11-14 03:25:33 [caché] Paine (vigente)
-2026-11-14 03:25:33 (31/99) Conchalí
-2026-11-14 03:25:33 [caché] Conchalí (vigente)
-2026-11-14 03:25:33 (32/99) Lo Prado
-2026-11-14 03:25:33 [caché] Lo Prado (vigente)
-2026-11-14 03:25:33 (33/99) Padre Hurtado
-2026-11-14 03:25:33 [caché] Padre Hurtado (vigente)
-2026-11-14 03:25:33 (34/99) Pedro Aguirre Cerda
-2026-11-14 03:25:33 [caché] Pedro Aguirre Cerda (vigente)
-2026-11-14 03:25:33 (35/99) La Granja
-2026-11-14 03:25:33 [caché] La Granja (vigente)
-2026-11-14 03:25:33 (36/99) El Bosque
-2026-11-14 03:25:33 [caché] El Bosque (vigente)
-2026-11-14 03:25:33 (37/99) La Pintana
-2026-11-14 03:25:33 [caché] La Pintana (vigente)
-2026-11-14 03:25:33 (38/99) Melipilla
-2026-11-14 03:25:33 [caché] Melipilla (vigente)
-2026-11-14 03:25:33 (39/99) Lo Espejo
-2026-11-14 03:25:33 [caché] Lo Espejo (vigente)
-2026-11-14 03:25:33 (40/99) San Ramón
-2026-11-14 03:25:33 [caché] San Ramón (vigente)
-2026-11-14 03:25:33 (41/99) Cerro Navia
-2026-11-14 03:25:33 [caché] Cerro Navia (vigente)
-2026-11-14 03:25:33 (42/99) Talagante
-2026-11-14 03:25:33 [caché] Talagante (vigente)
-2026-11-14 03:25:33 (43/99) Concón
-2026-11-14 03:25:33 [caché] Concón (vigente)
-2026-11-14 03:25:33 (44/99) Concepción
-2026-11-14 03:25:33 [caché] Concepción (vigente)
-2026-11-14 03:25:33 (45/99) Machalí
-2026-11-14 03:25:33 [caché] Machalí (vigente)
-2026-11-14 03:25:33 (46/99) Chiguayante
-2026-11-14 03:25:33 [caché] Chiguayante (vigente)
-2026-11-14 03:25:33 (47/99) Viña del Mar
-2026-11-14 03:25:33 [caché] Viña del Mar (vigente)
-2026-11-14 03:25:33 (48/99) Rancagua
-2026-11-14 03:25:33 [caché] Rancagua (vigente)
-2026-11-14 03:25:33 (49/99) San Pedro de la Paz
-2026-11-14 03:25:33 [caché] San Pedro de la Paz (vigente)
-2026-11-14 03:25:33 (50/99) Maule
-2026-11-14 03:25:33 [caché] Maule (vigente)
-2026-11-14 03:25:33 (51/99) Valparaíso
-2026-11-14 03:25:34 [ERROR] Valparaíso: NameError: name 'imite' is not defined
-2026-11-14 03:25:34 (52/99) Puerto Varas
-2026-11-14 03:25:34 [caché] Puerto Varas (vigente)
-2026-11-14 03:25:34 (53/99) Temuco
-2026-11-14 03:25:34 [caché] Temuco (vigente)
-2026-11-14 03:25:35 (54/99) Chillán
-2026-11-14 03:25:35 [caché] Chillán (vigente)
-2026-11-14 03:25:35 (55/99) Villa Alemana
-2026-11-14 03:25:35 [caché] Villa Alemana (vigente)
-2026-11-14 03:25:35 (56/99) Talca
-2026-11-14 03:25:35 [caché] Talca (vigente)
-2026-11-14 03:25:35 (57/99) Coronel
-2026-11-14 03:25:35 [caché] Coronel (vigente)
-2026-11-14 03:25:35 (58/99) Iquique
-2026-11-14 03:25:35 [caché] Iquique (vigente)
-2026-11-14 03:25:35 (59/99) Quilpué
-2026-11-14 03:25:35 [caché] Quilpué (vigente)
-2026-11-14 03:25:35 (60/99) Talcahuano
-2026-11-14 03:25:35 [caché] Talcahuano (vigente)
-2026-11-14 03:25:35 (61/99) La Serena
-2026-11-14 03:25:35 [caché] La Serena (vigente)
-2026-11-14 03:25:35 (62/99) Hualpén
-2026-11-14 03:25:36 [ERROR] Hualpén: NameError: name 'imite' is not defined
-2026-11-14 03:25:36 (63/99) Puerto Montt
-2026-11-14 03:25:37 [ERROR] Puerto Montt: NameError: name 'imite' is not defined
-2026-11-14 03:25:37 (64/99) Lota
-2026-11-14 03:25:38 [ERROR] Lota: NameError: name 'imite' is not defined
-2026-11-14 03:25:38 (65/99) Tomé
-2026-11-14 03:25:39 [ERROR] Tomé: NameError: name 'imite' is not defined
-2026-11-14 03:25:39 (66/99) Alto Hospicio
-2026-11-14 03:25:40 [ERROR] Alto Hospicio: NameError: name 'imite' is not defined
-2026-11-14 03:25:40 (67/99) Coquimbo
-2026-11-14 03:25:41 [ERROR] Coquimbo: NameError: name 'imite' is not defined
-2026-11-14 03:25:41 (68/99) Penco
-2026-11-14 03:25:44 [ERROR] Penco: NameError: name 'imite' is not defined
-2026-11-14 03:25:44 (69/99) Padre Las Casas
-2026-11-14 03:25:48 [ERROR] Padre Las Casas: NameError: name 'imite' is not defined
-2026-11-14 03:25:48 (70/99) Chillán Viejo
-2026-11-14 03:25:51 [ERROR] Chillán Viejo: NameError: name 'imite' is not defined
-2026-11-14 03:25:51 (71/99) Punta Arenas
-2026-11-14 03:25:55 [ERROR] Punta Arenas: ValueError: Punta Arenas: área 35,653 km² (¿región/provincia?). Agregar una consulta en CONSULTA_ESPECIAL
-2026-11-14 03:25:55 (72/99) Rengo
-2026-11-14 03:25:58 [ERROR] Rengo: NameError: name 'imite' is not defined
-2026-11-14 03:25:58 (73/99) Coyhaique
-2026-11-14 03:26:02 [ERROR] Coyhaique: NameError: name 'imite' is not defined
-2026-11-14 03:26:02 (74/99) Valdivia
-2026-11-14 03:26:05 [ERROR] Valdivia: NameError: name 'imite' is not defined
-2026-11-14 03:26:05 (75/99) La Calera
-2026-11-14 03:26:07 [ERROR] La Calera: NameError: name 'imite' is not defined
-2026-11-14 03:26:07 (76/99) Calama
-2026-11-14 03:26:11 [ERROR] Calama: NameError: name 'imite' is not defined
-2026-11-14 03:26:11 (77/99) Curicó
-2026-11-14 03:26:14 [ERROR] Curicó: NameError: name 'imite' is not defined
-2026-11-14 03:26:14 (78/99) Los Andes
-2026-11-14 03:26:17 [ERROR] Los Andes: NameError: name 'imite' is not defined
-2026-11-14 03:26:17 (79/99) San Felipe
-2026-11-14 03:26:21 [ERROR] San Felipe: NameError: name 'imite' is not defined
-2026-11-14 03:26:21 (80/99) Antofagasta
-2026-11-14 03:26:25 [ERROR] Antofagasta: NameError: name 'imite' is not defined
-2026-11-14 03:26:25 (81/99) Copiapó
-2026-11-14 03:26:28 [ERROR] Copiapó: NameError: name 'imite' is not defined
-2026-11-14 03:26:28 (82/99) Villarrica
-2026-11-14 03:26:33 [ERROR] Villarrica: NameError: name 'imite' is not defined
-2026-11-14 03:26:33 (83/99) Linares
-2026-11-14 03:26:36 [ERROR] Linares: NameError: name 'imite' is not defined
-2026-11-14 03:26:36 (84/99) Castro
-2026-11-14 03:26:38 [ERROR] Castro: NameError: name 'imite' is not defined
-2026-11-14 03:26:38 (85/99) San Fernando
-2026-11-14 03:26:40 [ERROR] San Fernando: NameError: name 'imite' is not defined
-2026-11-14 03:26:40 (86/99) Osorno
-2026-11-14 03:26:42 [ERROR] Osorno: NameError: name 'imite' is not defined
-2026-11-14 03:26:42 (87/99) San Antonio
-2026-11-14 03:26:44 [ERROR] San Antonio: NameError: name 'imite' is not defined
-2026-11-14 03:26:44 (88/99) San Carlos
-2026-11-14 03:26:46 [ERROR] San Carlos: NameError: name 'imite' is not defined
-2026-11-14 03:26:46 (89/99) Constitución
-2026-11-14 03:26:49 [ERROR] Constitución: NameError: name 'imite' is not defined
-2026-11-14 03:26:49 (90/99) Ovalle
-2026-11-14 03:26:51 [ERROR] Ovalle: NameError: name 'imite' is not defined
-2026-11-14 03:26:51 (91/99) San Javier
-2026-11-14 03:26:53 [ERROR] San Javier: NameError: name 'imite' is not defined
-2026-11-14 03:26:53 (92/99) Arica
-2026-11-14 03:26:55 [ERROR] Arica: NameError: name 'imite' is not defined
-2026-11-14 03:26:55 (93/99) Limache
-2026-11-14 03:26:57 [ERROR] Limache: NameError: name 'imite' is not defined
-2026-11-14 03:26:57 (94/99) Quillota
-2026-11-14 03:26:59 [ERROR] Quillota: NameError: name 'imite' is not defined
-2026-11-14 03:26:59 (95/99) Molina
-2026-11-14 03:27:01 [ERROR] Molina: NameError: name 'imite' is not defined
-2026-11-14 03:27:01 (96/99) Los Ángeles
-2026-11-14 03:27:03 [ERROR] Los Ángeles: NameError: name 'imite' is not defined
-2026-11-14 03:27:03 (97/99) Angol
-2026-11-14 03:27:05 [ERROR] Angol: NameError: name 'imite' is not defined
-2026-11-14 03:27:05 (98/99) Vallenar
-2026-11-14 03:27:07 [ERROR] Vallenar: NameError: name 'imite' is not defined
-2026-11-14 03:27:07 (99/99) San Vicente
-2026-11-14 03:27:09    [REVISAR] 'San Vicente' se geocodificó como 'San Vicente de Tagua Tagua, Provincia de Cachapoal, O'Higgins Region, 2970000, Chile'
-2026-11-14 03:27:09 [ERROR] San Vicente: NameError: name 'imite' is not defined
-2026-11-14 03:27:09 Tiempo total: 1.6 min
-2026-11-14 03:27:09 Comunas con error (volver a ejecutar esta celda o revisar CONSULTA_ESPECIAL / CENTRO_URBANO): ['Valparaíso', 'Hualpén', 'Puerto Montt', 'Lota', 'Tomé', 'Alto Hospicio', 'Coquimbo', 'Penco', 'Padre Las Casas', 'Chillán Viejo', 'Punta Arenas', 'Rengo', 'Coyhaique', 'Valdivia', 'La Calera', 'Calama', 'Curicó', 'Los Andes', 'San Felipe', 'Antofagasta', 'Copiapó', 'Villarrica', 'Linares', 'Castro', 'San Fernando', 'Osorno', 'San Antonio', 'San Carlos', 'Constitución', 'Ovalle', 'San Javier', 'Arica', 'Limache', 'Quillota', 'Molina', 'Los Ángeles', 'Angol', 'Vallenar', 'San Vicente']
-2026-11-14 03:27:09 FIN: 71340 elementos en 60 comunas
-2026-11-14 03:27:40 99 comunas: 60 con caché vigente, 39 por descargar
-2026-11-14 03:27:40    pendiente: Valparaíso (sin caché)
-2026-11-14 03:27:40    pendiente: Hualpén (sin caché)
-2026-11-14 03:27:40    pendiente: Puerto Montt (sin caché)
-2026-11-14 03:27:40    pendiente: Lota (sin caché)
-2026-11-14 03:27:40    pendiente: Tomé (sin caché)
-2026-11-14 03:27:40    pendiente: Alto Hospicio (sin caché)
-2026-11-14 03:27:40    pendiente: Coquimbo (sin caché)
-2026-11-14 03:27:40    pendiente: Penco (sin caché)
-2026-11-14 03:27:40    pendiente: Padre Las Casas (sin caché)
-2026-11-14 03:27:40    pendiente: Chillán Viejo (sin caché)
-2026-11-14 03:27:40    pendiente: Punta Arenas (sin caché)
-2026-11-14 03:27:40    pendiente: Rengo (sin caché)
-2026-11-14 03:27:40    pendiente: Coyhaique (sin caché)
-2026-11-14 03:27:40    pendiente: Valdivia (sin caché)
-2026-11-14 03:27:40    pendiente: La Calera (sin caché)
-2026-11-14 03:27:40    pendiente: Calama (sin caché)
-2026-11-14 03:27:40    pendiente: Curicó (sin caché)
-2026-11-14 03:27:40    pendiente: Los Andes (sin caché)
-2026-11-14 03:27:40    pendiente: San Felipe (sin caché)
-2026-11-14 03:27:40    pendiente: Antofagasta (sin caché)
-2026-11-14 03:27:40    pendiente: Copiapó (sin caché)
-2026-11-14 03:27:40    pendiente: Villarrica (sin caché)
-2026-11-14 03:27:40    pendiente: Linares (sin caché)
-2026-11-14 03:27:40    pendiente: Castro (sin caché)
-2026-11-14 03:27:40    pendiente: San Fernando (sin caché)
-2026-11-14 03:27:40    pendiente: Osorno (sin caché)
-2026-11-14 03:27:40    pendiente: San Antonio (sin caché)
-2026-11-14 03:27:40    pendiente: San Carlos (sin caché)
-2026-11-14 03:27:40    pendiente: Constitución (sin caché)
-2026-11-14 03:27:40    pendiente: Ovalle (sin caché)
-2026-11-14 03:27:40    pendiente: San Javier (sin caché)
-2026-11-14 03:27:40    pendiente: Arica (sin caché)
-2026-11-14 03:27:40    pendiente: Limache (sin caché)
-2026-11-14 03:27:40    pendiente: Quillota (sin caché)
-2026-11-14 03:27:40    pendiente: Molina (sin caché)
-2026-11-14 03:27:40    pendiente: Los Ángeles (sin caché)
-2026-11-14 03:27:40    pendiente: Angol (sin caché)
-2026-11-14 03:27:40    pendiente: Vallenar (sin caché)
-2026-11-14 03:27:40    pendiente: San Vicente (sin caché)
-2026-11-14 03:27:40 (1/99) Las Condes
-2026-11-14 03:27:40 [caché] Las Condes (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:27:40 (2/99) Vitacura
-2026-11-14 03:27:40 [caché] Vitacura (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:27:40 (3/99) Providencia
-2026-11-14 03:27:40 [caché] Providencia (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:27:40 (4/99) Ñuñoa
-2026-11-14 03:27:40 [caché] Ñuñoa (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:27:40 (5/99) Lo Barnechea
-2026-11-14 03:27:40 [caché] Lo Barnechea (vigente)
-2026-11-14 03:27:40 (6/99) La Reina
-2026-11-14 03:27:40 [caché] La Reina (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:27:40 (7/99) Santiago
-2026-11-14 03:27:40 [caché] Santiago (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:27:40 (8/99) San Miguel
-2026-11-14 03:27:40 [caché] San Miguel (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:27:40 (9/99) Huechuraba
-2026-11-14 03:27:40 [caché] Huechuraba (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:27:40 (10/99) Colina
-2026-11-14 03:27:40 [caché] Colina (vigente)
-2026-11-14 03:27:40 (11/99) Maipú
-2026-11-14 03:27:40 [caché] Maipú (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:27:40 (12/99) Peñalolén
-2026-11-14 03:27:40 [caché] Peñalolén (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:27:40 (13/99) Independencia
-2026-11-14 03:27:40 [caché] Independencia (vigente)
-2026-11-14 03:27:40 (14/99) La Cisterna
-2026-11-14 03:27:40 [caché] La Cisterna (vigente)
-2026-11-14 03:27:40 (15/99) Recoleta
-2026-11-14 03:27:40 [caché] Recoleta (vigente)
-2026-11-14 03:27:41 (16/99) Estación Central
-2026-11-14 03:27:41 [caché] Estación Central (vigente)
-2026-11-14 03:27:41 (17/99) Macul
-2026-11-14 03:27:41 [caché] Macul (vigente)
-2026-11-14 03:27:41 (18/99) La Florida
-2026-11-14 03:27:41 [caché] La Florida (vigente)
-2026-11-14 03:27:41 (19/99) Pudahuel
-2026-11-14 03:27:41 [caché] Pudahuel (vigente)
-2026-11-14 03:27:41 (20/99) Cerrillos
-2026-11-14 03:27:41 [caché] Cerrillos (vigente)
-2026-11-14 03:27:41 (21/99) Quinta Normal
-2026-11-14 03:27:41 [caché] Quinta Normal (vigente)
-2026-11-14 03:27:41 (22/99) San Joaquín
-2026-11-14 03:27:41 [caché] San Joaquín (vigente)
-2026-11-14 03:27:41 (23/99) Peñaflor
-2026-11-14 03:27:41 [caché] Peñaflor (vigente)
-2026-11-14 03:27:41 (24/99) Quilicura
-2026-11-14 03:27:41 [caché] Quilicura (vigente)
-2026-11-14 03:27:41 (25/99) Puente Alto
-2026-11-14 03:27:41 [caché] Puente Alto (vigente)
-2026-11-14 03:27:41 (26/99) Lampa
-2026-11-14 03:27:41 [caché] Lampa (vigente)
-2026-11-14 03:27:41 (27/99) Renca
-2026-11-14 03:27:41 [caché] Renca (vigente)
-2026-11-14 03:27:41 (28/99) Buin
-2026-11-14 03:27:41 [caché] Buin (vigente)
-2026-11-14 03:27:41 (29/99) San Bernardo
-2026-11-14 03:27:41 [caché] San Bernardo (vigente)
-2026-11-14 03:27:41 (30/99) Paine
-2026-11-14 03:27:41 [caché] Paine (vigente)
-2026-11-14 03:27:41 (31/99) Conchalí
-2026-11-14 03:27:41 [caché] Conchalí (vigente)
-2026-11-14 03:27:41 (32/99) Lo Prado
-2026-11-14 03:27:41 [caché] Lo Prado (vigente)
-2026-11-14 03:27:41 (33/99) Padre Hurtado
-2026-11-14 03:27:41 [caché] Padre Hurtado (vigente)
-2026-11-14 03:27:41 (34/99) Pedro Aguirre Cerda
-2026-11-14 03:27:41 [caché] Pedro Aguirre Cerda (vigente)
-2026-11-14 03:27:41 (35/99) La Granja
-2026-11-14 03:27:41 [caché] La Granja (vigente)
-2026-11-14 03:27:41 (36/99) El Bosque
-2026-11-14 03:27:41 [caché] El Bosque (vigente)
-2026-11-14 03:27:41 (37/99) La Pintana
-2026-11-14 03:27:41 [caché] La Pintana (vigente)
-2026-11-14 03:27:41 (38/99) Melipilla
-2026-11-14 03:27:41 [caché] Melipilla (vigente)
-2026-11-14 03:27:41 (39/99) Lo Espejo
-2026-11-14 03:27:41 [caché] Lo Espejo (vigente)
-2026-11-14 03:27:41 (40/99) San Ramón
-2026-11-14 03:27:41 [caché] San Ramón (vigente)
-2026-11-14 03:27:41 (41/99) Cerro Navia
-2026-11-14 03:27:41 [caché] Cerro Navia (vigente)
-2026-11-14 03:27:41 (42/99) Talagante
-2026-11-14 03:27:41 [caché] Talagante (vigente)
-2026-11-14 03:27:41 (43/99) Concón
-2026-11-14 03:27:41 [caché] Concón (vigente)
-2026-11-14 03:27:41 (44/99) Concepción
-2026-11-14 03:27:41 [caché] Concepción (vigente)
-2026-11-14 03:27:41 (45/99) Machalí
-2026-11-14 03:27:41 [caché] Machalí (vigente)
-2026-11-14 03:27:41 (46/99) Chiguayante
-2026-11-14 03:27:41 [caché] Chiguayante (vigente)
-2026-11-14 03:27:41 (47/99) Viña del Mar
-2026-11-14 03:27:41 [caché] Viña del Mar (vigente)
-2026-11-14 03:27:41 (48/99) Rancagua
-2026-11-14 03:27:41 [caché] Rancagua (vigente)
-2026-11-14 03:27:41 (49/99) San Pedro de la Paz
-2026-11-14 03:27:41 [caché] San Pedro de la Paz (vigente)
-2026-11-14 03:27:41 (50/99) Maule
-2026-11-14 03:27:41 [caché] Maule (vigente)
-2026-11-14 03:27:41 (51/99) Valparaíso
-2026-11-14 03:28:08 [ok] Valparaíso: 1734 elementos (3 duplicados eliminados), 317.3 km², 27s
-2026-11-14 03:28:15 99 comunas: 61 con caché vigente, 38 por descargar
-2026-11-14 03:28:15    pendiente: Hualpén (sin caché)
-2026-11-14 03:28:15    pendiente: Puerto Montt (sin caché)
-2026-11-14 03:28:15    pendiente: Lota (sin caché)
-2026-11-14 03:28:15    pendiente: Tomé (sin caché)
-2026-11-14 03:28:15    pendiente: Alto Hospicio (sin caché)
-2026-11-14 03:28:15    pendiente: Coquimbo (sin caché)
-2026-11-14 03:28:15    pendiente: Penco (sin caché)
-2026-11-14 03:28:15    pendiente: Padre Las Casas (sin caché)
-2026-11-14 03:28:15    pendiente: Chillán Viejo (sin caché)
-2026-11-14 03:28:15    pendiente: Punta Arenas (sin caché)
-2026-11-14 03:28:15    pendiente: Rengo (sin caché)
-2026-11-14 03:28:15    pendiente: Coyhaique (sin caché)
-2026-11-14 03:28:15    pendiente: Valdivia (sin caché)
-2026-11-14 03:28:15    pendiente: La Calera (sin caché)
-2026-11-14 03:28:15    pendiente: Calama (sin caché)
-2026-11-14 03:28:15    pendiente: Curicó (sin caché)
-2026-11-14 03:28:15    pendiente: Los Andes (sin caché)
-2026-11-14 03:28:15    pendiente: San Felipe (sin caché)
-2026-11-14 03:28:15    pendiente: Antofagasta (sin caché)
-2026-11-14 03:28:15    pendiente: Copiapó (sin caché)
-2026-11-14 03:28:15    pendiente: Villarrica (sin caché)
-2026-11-14 03:28:15    pendiente: Linares (sin caché)
-2026-11-14 03:28:15    pendiente: Castro (sin caché)
-2026-11-14 03:28:15    pendiente: San Fernando (sin caché)
-2026-11-14 03:28:15    pendiente: Osorno (sin caché)
-2026-11-14 03:28:15    pendiente: San Antonio (sin caché)
-2026-11-14 03:28:15    pendiente: San Carlos (sin caché)
-2026-11-14 03:28:15    pendiente: Constitución (sin caché)
-2026-11-14 03:28:15    pendiente: Ovalle (sin caché)
-2026-11-14 03:28:15    pendiente: San Javier (sin caché)
-2026-11-14 03:28:15    pendiente: Arica (sin caché)
-2026-11-14 03:28:15    pendiente: Limache (sin caché)
-2026-11-14 03:28:15    pendiente: Quillota (sin caché)
-2026-11-14 03:28:15    pendiente: Molina (sin caché)
-2026-11-14 03:28:15    pendiente: Los Ángeles (sin caché)
-2026-11-14 03:28:15    pendiente: Angol (sin caché)
-2026-11-14 03:28:15    pendiente: Vallenar (sin caché)
-2026-11-14 03:28:15    pendiente: San Vicente (sin caché)
-2026-11-14 03:28:15 (1/99) Las Condes
-2026-11-14 03:28:15 [caché] Las Condes (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:28:15 (2/99) Vitacura
-2026-11-14 03:28:15 [caché] Vitacura (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:28:15 (3/99) Providencia
-2026-11-14 03:28:15 [caché] Providencia (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:28:15 (4/99) Ñuñoa
-2026-11-14 03:28:15 [caché] Ñuñoa (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:28:15 (5/99) Lo Barnechea
-2026-11-14 03:28:15 [caché] Lo Barnechea (vigente)
-2026-11-14 03:28:15 (6/99) La Reina
-2026-11-14 03:28:15 [caché] La Reina (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:28:15 (7/99) Santiago
-2026-11-14 03:28:15 [caché] Santiago (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:28:15 (8/99) San Miguel
-2026-11-14 03:28:15 [caché] San Miguel (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:28:15 (9/99) Huechuraba
-2026-11-14 03:28:15 [caché] Huechuraba (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:28:15 (10/99) Colina
-2026-11-14 03:28:15 [caché] Colina (vigente)
-2026-11-14 03:28:15 (11/99) Maipú
-2026-11-14 03:28:15 [caché] Maipú (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:28:15 (12/99) Peñalolén
-2026-11-14 03:28:15 [caché] Peñalolén (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 03:28:15 (13/99) Independencia
-2026-11-14 03:28:15 [caché] Independencia (vigente)
-2026-11-14 03:28:15 (14/99) La Cisterna
-2026-11-14 03:28:15 [caché] La Cisterna (vigente)
-2026-11-14 03:28:15 (15/99) Recoleta
-2026-11-14 03:28:15 [caché] Recoleta (vigente)
-2026-11-14 03:28:16 (16/99) Estación Central
-2026-11-14 03:28:16 [caché] Estación Central (vigente)
-2026-11-14 03:28:16 (17/99) Macul
-2026-11-14 03:28:16 [caché] Macul (vigente)
-2026-11-14 03:28:16 (18/99) La Florida
-2026-11-14 03:28:16 [caché] La Florida (vigente)
-2026-11-14 03:28:16 (19/99) Pudahuel
-2026-11-14 03:28:16 [caché] Pudahuel (vigente)
-2026-11-14 03:28:16 (20/99) Cerrillos
-2026-11-14 03:28:16 [caché] Cerrillos (vigente)
-2026-11-14 03:28:16 (21/99) Quinta Normal
-2026-11-14 03:28:16 [caché] Quinta Normal (vigente)
-2026-11-14 03:28:16 (22/99) San Joaquín
-2026-11-14 03:28:16 [caché] San Joaquín (vigente)
-2026-11-14 03:28:16 (23/99) Peñaflor
-2026-11-14 03:28:16 [caché] Peñaflor (vigente)
-2026-11-14 03:28:16 (24/99) Quilicura
-2026-11-14 03:28:16 [caché] Quilicura (vigente)
-2026-11-14 03:28:16 (25/99) Puente Alto
-2026-11-14 03:28:16 [caché] Puente Alto (vigente)
-2026-11-14 03:28:16 (26/99) Lampa
-2026-11-14 03:28:16 [caché] Lampa (vigente)
-2026-11-14 03:28:16 (27/99) Renca
-2026-11-14 03:28:16 [caché] Renca (vigente)
-2026-11-14 03:28:16 (28/99) Buin
-2026-11-14 03:28:16 [caché] Buin (vigente)
-2026-11-14 03:28:16 (29/99) San Bernardo
-2026-11-14 03:28:16 [caché] San Bernardo (vigente)
-2026-11-14 03:28:16 (30/99) Paine
-2026-11-14 03:28:16 [caché] Paine (vigente)
-2026-11-14 03:28:16 (31/99) Conchalí
-2026-11-14 03:28:16 [caché] Conchalí (vigente)
-2026-11-14 03:28:16 (32/99) Lo Prado
-2026-11-14 03:28:16 [caché] Lo Prado (vigente)
-2026-11-14 03:28:16 (33/99) Padre Hurtado
-2026-11-14 03:28:16 [caché] Padre Hurtado (vigente)
-2026-11-14 03:28:16 (34/99) Pedro Aguirre Cerda
-2026-11-14 03:28:16 [caché] Pedro Aguirre Cerda (vigente)
-2026-11-14 03:28:16 (35/99) La Granja
-2026-11-14 03:28:16 [caché] La Granja (vigente)
-2026-11-14 03:28:16 (36/99) El Bosque
-2026-11-14 03:28:16 [caché] El Bosque (vigente)
-2026-11-14 03:28:16 (37/99) La Pintana
-2026-11-14 03:28:16 [caché] La Pintana (vigente)
-2026-11-14 03:28:16 (38/99) Melipilla
-2026-11-14 03:28:16 [caché] Melipilla (vigente)
-2026-11-14 03:28:16 (39/99) Lo Espejo
-2026-11-14 03:28:16 [caché] Lo Espejo (vigente)
-2026-11-14 03:28:16 (40/99) San Ramón
-2026-11-14 03:28:16 [caché] San Ramón (vigente)
-2026-11-14 03:28:16 (41/99) Cerro Navia
-2026-11-14 03:28:16 [caché] Cerro Navia (vigente)
-2026-11-14 03:28:16 (42/99) Talagante
-2026-11-14 03:28:16 [caché] Talagante (vigente)
-2026-11-14 03:28:16 (43/99) Concón
-2026-11-14 03:28:16 [caché] Concón (vigente)
-2026-11-14 03:28:16 (44/99) Concepción
-2026-11-14 03:28:16 [caché] Concepción (vigente)
-2026-11-14 03:28:16 (45/99) Machalí
-2026-11-14 03:28:16 [caché] Machalí (vigente)
-2026-11-14 03:28:16 (46/99) Chiguayante
-2026-11-14 03:28:16 [caché] Chiguayante (vigente)
-2026-11-14 03:28:16 (47/99) Viña del Mar
-2026-11-14 03:28:16 [caché] Viña del Mar (vigente)
-2026-11-14 03:28:16 (48/99) Rancagua
-2026-11-14 03:28:16 [caché] Rancagua (vigente)
-2026-11-14 03:28:16 (49/99) San Pedro de la Paz
-2026-11-14 03:28:16 [caché] San Pedro de la Paz (vigente)
-2026-11-14 03:28:16 (50/99) Maule
-2026-11-14 03:28:16 [caché] Maule (vigente)
-2026-11-14 03:28:16 (51/99) Valparaíso
-2026-11-14 03:28:16 [caché] Valparaíso (vigente)
-2026-11-14 03:28:16 (52/99) Puerto Varas
-2026-11-14 03:28:16 [caché] Puerto Varas (vigente)
-2026-11-14 03:28:16 (53/99) Temuco
-2026-11-14 03:28:16 [caché] Temuco (vigente)
-2026-11-14 03:28:16 (54/99) Chillán
-2026-11-14 03:28:16 [caché] Chillán (vigente)
-2026-11-14 03:28:16 (55/99) Villa Alemana
-2026-11-14 03:28:16 [caché] Villa Alemana (vigente)
-2026-11-14 03:28:16 (56/99) Talca
-2026-11-14 03:28:16 [caché] Talca (vigente)
-2026-11-14 03:28:16 (57/99) Coronel
-2026-11-14 03:28:16 [caché] Coronel (vigente)
-2026-11-14 03:28:16 (58/99) Iquique
-2026-11-14 03:28:16 [caché] Iquique (vigente)
-2026-11-14 03:28:16 (59/99) Quilpué
-2026-11-14 03:28:16 [caché] Quilpué (vigente)
-2026-11-14 03:28:16 (60/99) Talcahuano
-2026-11-14 03:28:16 [caché] Talcahuano (vigente)
-2026-11-14 03:28:16 (61/99) La Serena
-2026-11-14 03:28:16 [caché] La Serena (vigente)
-2026-11-14 03:28:16 (62/99) Hualpén
-2026-11-14 03:28:40 [ok] Hualpén: 830 elementos (0 duplicados eliminados), 53.9 km², 24s
-2026-11-14 03:28:45 (63/99) Puerto Montt
-2026-11-14 03:32:55 [ok] Puerto Montt: 2031 elementos (3 duplicados eliminados), 293.8 km² (zona urbana), 250s
-2026-11-14 03:33:00 (64/99) Lota
-2026-11-14 03:38:06 [ok] Lota: 123 elementos (0 duplicados eliminados), 115.8 km², 306s
-2026-11-14 03:38:11 (65/99) Tomé
-2026-11-14 03:41:25 [ok] Tomé: 252 elementos (1 duplicados eliminados), 495.8 km², 195s
-2026-11-14 03:41:30 (66/99) Alto Hospicio
-2026-11-14 03:41:48 [ok] Alto Hospicio: 349 elementos (2 duplicados eliminados), 569.2 km², 18s
-2026-11-14 03:41:53 (67/99) Coquimbo
-2026-11-14 03:43:10 [ok] Coquimbo: 1441 elementos (1 duplicados eliminados), 121.4 km² (zona urbana), 76s
-2026-11-14 03:43:15 (68/99) Penco
-2026-11-14 03:43:41 [ok] Penco: 455 elementos (3 duplicados eliminados), 108.0 km², 26s
-2026-11-14 03:43:46 (69/99) Padre Las Casas
-2026-11-14 03:46:09 [ok] Padre Las Casas: 598 elementos (0 duplicados eliminados), 464.7 km², 143s
-2026-11-14 03:46:14 (70/99) Chillán Viejo
-2026-11-14 03:48:36 [ok] Chillán Viejo: 373 elementos (0 duplicados eliminados), 263.7 km², 142s
-2026-11-14 03:48:41 (71/99) Punta Arenas
-2026-11-14 03:48:42 [ERROR] Punta Arenas: ValueError: Punta Arenas: área 35,653 km² (¿región/provincia?). Agregar una consulta en CONSULTA_ESPECIAL
-2026-11-14 03:48:42 (72/99) Rengo
-2026-11-14 03:49:11 [ok] Rengo: 493 elementos (1 duplicados eliminados), 584.5 km², 28s
-2026-11-14 03:49:16 (73/99) Coyhaique
-2026-11-14 03:49:35 [ok] Coyhaique: 371 elementos (1 duplicados eliminados), 300.2 km² (zona urbana), 19s
-2026-11-14 03:49:40 (74/99) Valdivia
-2026-11-14 03:57:05 [ok] Valdivia: 1553 elementos (3 duplicados eliminados), 292.6 km² (zona urbana), 445s
-2026-11-14 03:57:10 (75/99) La Calera
-2026-11-14 03:58:55 [ok] La Calera: 233 elementos (0 duplicados eliminados), 60.3 km², 105s
-2026-11-14 03:59:00 (76/99) Calama
-2026-11-14 04:02:02 [ok] Calama: 708 elementos (2 duplicados eliminados), 313.7 km² (zona urbana), 183s
-2026-11-14 04:02:07 (77/99) Curicó
-2026-11-14 04:02:32 [ok] Curicó: 870 elementos (3 duplicados eliminados), 192.8 km² (zona urbana), 24s
-2026-11-14 04:02:37 (78/99) Los Andes
-2026-11-14 04:07:40 [ok] Los Andes: 241 elementos (0 duplicados eliminados), 50.9 km² (zona urbana), 303s
-2026-11-14 04:07:45 (79/99) San Felipe
-2026-11-14 04:08:10 [ok] San Felipe: 219 elementos (3 duplicados eliminados), 182.2 km², 25s
-2026-11-14 04:08:15 (80/99) Antofagasta
-2026-11-14 04:11:21 [ok] Antofagasta: 1629 elementos (5 duplicados eliminados), 180.7 km² (zona urbana), 186s
-2026-11-14 04:11:26 (81/99) Copiapó
-2026-11-14 04:11:54 [ok] Copiapó: 794 elementos (3 duplicados eliminados), 308.1 km² (zona urbana), 29s
-2026-11-14 04:11:59 (82/99) Villarrica
-2026-11-14 04:15:44 [ok] Villarrica: 365 elementos (2 duplicados eliminados), 313.1 km² (zona urbana), 225s
-2026-11-14 04:15:49 (83/99) Linares
-2026-11-14 04:16:05 [ok] Linares: 679 elementos (0 duplicados eliminados), 221.1 km² (zona urbana), 16s
-2026-11-14 04:16:10 (84/99) Castro
-2026-11-14 04:21:15 [ok] Castro: 461 elementos (2 duplicados eliminados), 722.7 km², 305s
-2026-11-14 04:21:20 (85/99) San Fernando
-2026-11-14 04:21:44 [ok] San Fernando: 384 elementos (2 duplicados eliminados), 163.6 km² (zona urbana), 24s
-2026-11-14 04:21:49 (86/99) Osorno
-2026-11-14 04:23:02 [ok] Osorno: 910 elementos (1 duplicados eliminados), 286.1 km² (zona urbana), 73s
-2026-11-14 04:23:07 (87/99) San Antonio
-2026-11-14 04:23:30 [ok] San Antonio: 389 elementos (0 duplicados eliminados), 408.3 km², 23s
-2026-11-14 04:23:35 (88/99) San Carlos
-2026-11-14 04:23:53 [ok] San Carlos: 359 elementos (0 duplicados eliminados), 302.4 km² (zona urbana), 18s
-2026-11-14 04:23:58 (89/99) Constitución
-2026-11-14 04:29:35 [ok] Constitución: 274 elementos (2 duplicados eliminados), 194.4 km² (zona urbana), 338s
-2026-11-14 04:29:40 (90/99) Ovalle
-2026-11-14 04:30:58 [ok] Ovalle: 492 elementos (1 duplicados eliminados), 313.7 km² (zona urbana), 78s
-2026-11-14 04:31:03 (91/99) San Javier
-2026-11-14 04:32:27 [ok] San Javier: 258 elementos (1 duplicados eliminados), 178.9 km² (zona urbana), 84s
-2026-11-14 04:32:32 (92/99) Arica
-2026-11-14 04:33:49 [ok] Arica: 1095 elementos (3 duplicados eliminados), 177.1 km² (zona urbana), 77s
-2026-11-14 04:33:54 (93/99) Limache
-2026-11-14 04:35:17 [ok] Limache: 499 elementos (2 duplicados eliminados), 294.5 km², 83s
-2026-11-14 04:35:22 (94/99) Quillota
-2026-11-14 04:38:22 [ok] Quillota: 443 elementos (0 duplicados eliminados), 300.7 km², 181s
-2026-11-14 04:38:27 (95/99) Molina
-2026-11-14 04:39:48 [ok] Molina: 242 elementos (0 duplicados eliminados), 186.9 km² (zona urbana), 81s
-2026-11-14 04:39:53 (96/99) Los Ángeles
-2026-11-14 04:40:19 [ok] Los Ángeles: 908 elementos (1 duplicados eliminados), 313.7 km² (zona urbana), 26s
-2026-11-14 04:40:24 (97/99) Angol
-2026-11-14 04:40:50 [ok] Angol: 312 elementos (1 duplicados eliminados), 301.6 km² (zona urbana), 25s
-2026-11-14 04:40:55 (98/99) Vallenar
-2026-11-14 04:41:12 [ok] Vallenar: 205 elementos (2 duplicados eliminados), 313.7 km² (zona urbana), 17s
-2026-11-14 04:41:17 (99/99) San Vicente
-2026-11-14 04:41:18    [REVISAR] 'San Vicente' se geocodificó como 'San Vicente de Tagua Tagua, Provincia de Cachapoal, O'Higgins Region, 2970000, Chile'
-2026-11-14 04:43:24 [ok] San Vicente: 582 elementos (1 duplicados eliminados), 484.1 km², 127s
-2026-11-14 04:43:24 Tiempo total: 75.1 min
-2026-11-14 04:43:24 Comunas con error (volver a ejecutar esta celda o revisar CONSULTA_ESPECIAL / CENTRO_URBANO): ['Punta Arenas']
-2026-11-14 04:43:24 FIN: 95494 elementos en 98 comunas
-2026-11-14 04:43:35 Guardado: datos_comunas/features_comunas.gpkg datos_comunas/features_comunas.csv datos_comunas/resumen_conteos.csv dataset/raw/dataset_comunas.csv
-2026-11-14 12:12:52 Guardado: datos_comunas/features_comunas.gpkg datos_comunas/features_comunas.csv datos_comunas/resumen_conteos.csv dataset/raw/dataset_comunas.csv
-2026-11-14 21:27:02 99 comunas: 98 con caché vigente, 1 por descargar
-2026-11-14 21:27:02    pendiente: Punta Arenas (sin caché)
-2026-11-14 21:27:02 (1/99) Las Condes
-2026-11-14 21:27:02 [caché] Las Condes (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 21:27:02 (2/99) Vitacura
-2026-11-14 21:27:03 [caché] Vitacura (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 21:27:03 (3/99) Providencia
-2026-11-14 21:27:03 [caché] Providencia (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 21:27:03 (4/99) Ñuñoa
-2026-11-14 21:27:03 [caché] Ñuñoa (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 21:27:03 (5/99) Lo Barnechea
-2026-11-14 21:27:03 [caché] Lo Barnechea (vigente)
-2026-11-14 21:27:03 (6/99) La Reina
-2026-11-14 21:27:03 [caché] La Reina (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 21:27:03 (7/99) Santiago
-2026-11-14 21:27:03 [caché] Santiago (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 21:27:03 (8/99) San Miguel
-2026-11-14 21:27:03 [caché] San Miguel (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 21:27:03 (9/99) Huechuraba
-2026-11-14 21:27:03 [caché] Huechuraba (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 21:27:03 (10/99) Colina
-2026-11-14 21:27:03 [caché] Colina (vigente)
-2026-11-14 21:27:03 (11/99) Maipú
-2026-11-14 21:27:03 [caché] Maipú (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 21:27:03 (12/99) Peñalolén
-2026-11-14 21:27:03 [caché] Peñalolén (caché antigua sin firma; se asume la misma configuración)
-2026-11-14 21:27:03 (13/99) Independencia
-2026-11-14 21:27:03 [caché] Independencia (vigente)
-2026-11-14 21:27:03 (14/99) La Cisterna
-2026-11-14 21:27:03 [caché] La Cisterna (vigente)
-2026-11-14 21:27:03 (15/99) Recoleta
-2026-11-14 21:27:03 [caché] Recoleta (vigente)
-2026-11-14 21:27:03 (16/99) Estación Central
-2026-11-14 21:27:03 [caché] Estación Central (vigente)
-2026-11-14 21:27:03 (17/99) Macul
-2026-11-14 21:27:03 [caché] Macul (vigente)
-2026-11-14 21:27:03 (18/99) La Florida
-2026-11-14 21:27:03 [caché] La Florida (vigente)
-2026-11-14 21:27:03 (19/99) Pudahuel
-2026-11-14 21:27:03 [caché] Pudahuel (vigente)
-2026-11-14 21:27:03 (20/99) Cerrillos
-2026-11-14 21:27:03 [caché] Cerrillos (vigente)
-2026-11-14 21:27:03 (21/99) Quinta Normal
-2026-11-14 21:27:03 [caché] Quinta Normal (vigente)
-2026-11-14 21:27:03 (22/99) San Joaquín
-2026-11-14 21:27:03 [caché] San Joaquín (vigente)
-2026-11-14 21:27:03 (23/99) Peñaflor
-2026-11-14 21:27:03 [caché] Peñaflor (vigente)
-2026-11-14 21:27:03 (24/99) Quilicura
-2026-11-14 21:27:03 [caché] Quilicura (vigente)
-2026-11-14 21:27:03 (25/99) Puente Alto
-2026-11-14 21:27:03 [caché] Puente Alto (vigente)
-2026-11-14 21:27:03 (26/99) Lampa
-2026-11-14 21:27:03 [caché] Lampa (vigente)
-2026-11-14 21:27:03 (27/99) Renca
-2026-11-14 21:27:03 [caché] Renca (vigente)
-2026-11-14 21:27:03 (28/99) Buin
-2026-11-14 21:27:03 [caché] Buin (vigente)
-2026-11-14 21:27:03 (29/99) San Bernardo
-2026-11-14 21:27:03 [caché] San Bernardo (vigente)
-2026-11-14 21:27:03 (30/99) Paine
-2026-11-14 21:27:03 [caché] Paine (vigente)
-2026-11-14 21:27:03 (31/99) Conchalí
-2026-11-14 21:27:03 [caché] Conchalí (vigente)
-2026-11-14 21:27:03 (32/99) Lo Prado
-2026-11-14 21:27:03 [caché] Lo Prado (vigente)
-2026-11-14 21:27:03 (33/99) Padre Hurtado
-2026-11-14 21:27:03 [caché] Padre Hurtado (vigente)
-2026-11-14 21:27:03 (34/99) Pedro Aguirre Cerda
-2026-11-14 21:27:03 [caché] Pedro Aguirre Cerda (vigente)
-2026-11-14 21:27:03 (35/99) La Granja
-2026-11-14 21:27:03 [caché] La Granja (vigente)
-2026-11-14 21:27:03 (36/99) El Bosque
-2026-11-14 21:27:03 [caché] El Bosque (vigente)
-2026-11-14 21:27:03 (37/99) La Pintana
-2026-11-14 21:27:03 [caché] La Pintana (vigente)
-2026-11-14 21:27:03 (38/99) Melipilla
-2026-11-14 21:27:03 [caché] Melipilla (vigente)
-2026-11-14 21:27:03 (39/99) Lo Espejo
-2026-11-14 21:27:03 [caché] Lo Espejo (vigente)
-2026-11-14 21:27:03 (40/99) San Ramón
-2026-11-14 21:27:03 [caché] San Ramón (vigente)
-2026-11-14 21:27:03 (41/99) Cerro Navia
-2026-11-14 21:27:03 [caché] Cerro Navia (vigente)
-2026-11-14 21:27:03 (42/99) Talagante
-2026-11-14 21:27:03 [caché] Talagante (vigente)
-2026-11-14 21:27:03 (43/99) Concón
-2026-11-14 21:27:03 [caché] Concón (vigente)
-2026-11-14 21:27:03 (44/99) Concepción
-2026-11-14 21:27:03 [caché] Concepción (vigente)
-2026-11-14 21:27:03 (45/99) Machalí
-2026-11-14 21:27:04 [caché] Machalí (vigente)
-2026-11-14 21:27:04 (46/99) Chiguayante
-2026-11-14 21:27:04 [caché] Chiguayante (vigente)
-2026-11-14 21:27:04 (47/99) Viña del Mar
-2026-11-14 21:27:04 [caché] Viña del Mar (vigente)
-2026-11-14 21:27:04 (48/99) Rancagua
-2026-11-14 21:27:04 [caché] Rancagua (vigente)
-2026-11-14 21:27:04 (49/99) San Pedro de la Paz
-2026-11-14 21:27:04 [caché] San Pedro de la Paz (vigente)
-2026-11-14 21:27:04 (50/99) Maule
-2026-11-14 21:27:04 [caché] Maule (vigente)
-2026-11-14 21:27:04 (51/99) Valparaíso
-2026-11-14 21:27:04 [caché] Valparaíso (vigente)
-2026-11-14 21:27:04 (52/99) Puerto Varas
-2026-11-14 21:27:04 [caché] Puerto Varas (vigente)
-2026-11-14 21:27:04 (53/99) Temuco
-2026-11-14 21:27:04 [caché] Temuco (vigente)
-2026-11-14 21:27:04 (54/99) Chillán
-2026-11-14 21:27:04 [caché] Chillán (vigente)
-2026-11-14 21:27:04 (55/99) Villa Alemana
-2026-11-14 21:27:04 [caché] Villa Alemana (vigente)
-2026-11-14 21:27:04 (56/99) Talca
-2026-11-14 21:27:04 [caché] Talca (vigente)
-2026-11-14 21:27:04 (57/99) Coronel
-2026-11-14 21:27:04 [caché] Coronel (vigente)
-2026-11-14 21:27:04 (58/99) Iquique
-2026-11-14 21:27:04 [caché] Iquique (vigente)
-2026-11-14 21:27:04 (59/99) Quilpué
-2026-11-14 21:27:04 [caché] Quilpué (vigente)
-2026-11-14 21:27:04 (60/99) Talcahuano
-2026-11-14 21:27:04 [caché] Talcahuano (vigente)
-2026-11-14 21:27:04 (61/99) La Serena
-2026-11-14 21:27:04 [caché] La Serena (vigente)
-2026-11-14 21:27:04 (62/99) Hualpén
-2026-11-14 21:27:04 [caché] Hualpén (vigente)
-2026-11-14 21:27:04 (63/99) Puerto Montt
-2026-11-14 21:27:04 [caché] Puerto Montt (vigente)
-2026-11-14 21:27:04 (64/99) Lota
-2026-11-14 21:27:04 [caché] Lota (vigente)
-2026-11-14 21:27:04 (65/99) Tomé
-2026-11-14 21:27:04 [caché] Tomé (vigente)
-2026-11-14 21:27:04 (66/99) Alto Hospicio
-2026-11-14 21:27:04 [caché] Alto Hospicio (vigente)
-2026-11-14 21:27:04 (67/99) Coquimbo
-2026-11-14 21:27:04 [caché] Coquimbo (vigente)
-2026-11-14 21:27:04 (68/99) Penco
-2026-11-14 21:27:04 [caché] Penco (vigente)
-2026-11-14 21:27:04 (69/99) Padre Las Casas
-2026-11-14 21:27:04 [caché] Padre Las Casas (vigente)
-2026-11-14 21:27:04 (70/99) Chillán Viejo
-2026-11-14 21:27:04 [caché] Chillán Viejo (vigente)
-2026-11-14 21:27:04 (71/99) Punta Arenas
-2026-11-14 21:27:05 [ERROR] Punta Arenas: ValueError: Punta Arenas: área 35,653 km² (¿región/provincia?). Agregar una consulta en CONSULTA_ESPECIAL
-2026-11-14 21:27:05 (72/99) Rengo
-2026-11-14 21:27:05 [caché] Rengo (vigente)
-2026-11-14 21:27:05 (73/99) Coyhaique
-2026-11-14 21:27:05 [caché] Coyhaique (vigente)
-2026-11-14 21:27:05 (74/99) Valdivia
-2026-11-14 21:27:05 [caché] Valdivia (vigente)
-2026-11-14 21:27:05 (75/99) La Calera
-2026-11-14 21:27:05 [caché] La Calera (vigente)
-2026-11-14 21:27:05 (76/99) Calama
-2026-11-14 21:27:05 [caché] Calama (vigente)
-2026-11-14 21:27:05 (77/99) Curicó
-2026-11-14 21:27:05 [caché] Curicó (vigente)
-2026-11-14 21:27:05 (78/99) Los Andes
-2026-11-14 21:27:05 [caché] Los Andes (vigente)
-2026-11-14 21:27:05 (79/99) San Felipe
-2026-11-14 21:27:05 [caché] San Felipe (vigente)
-2026-11-14 21:27:05 (80/99) Antofagasta
-2026-11-14 21:27:05 [caché] Antofagasta (vigente)
-2026-11-14 21:27:05 (81/99) Copiapó
-2026-11-14 21:27:05 [caché] Copiapó (vigente)
-2026-11-14 21:27:05 (82/99) Villarrica
-2026-11-14 21:27:05 [caché] Villarrica (vigente)
-2026-11-14 21:27:05 (83/99) Linares
-2026-11-14 21:27:05 [caché] Linares (vigente)
-2026-11-14 21:27:05 (84/99) Castro
-2026-11-14 21:27:05 [caché] Castro (vigente)
-2026-11-14 21:27:05 (85/99) San Fernando
-2026-11-14 21:27:05 [caché] San Fernando (vigente)
-2026-11-14 21:27:05 (86/99) Osorno
-2026-11-14 21:27:05 [caché] Osorno (vigente)
-2026-11-14 21:27:05 (87/99) San Antonio
-2026-11-14 21:27:05 [caché] San Antonio (vigente)
-2026-11-14 21:27:05 (88/99) San Carlos
-2026-11-14 21:27:05 [caché] San Carlos (vigente)
-2026-11-14 21:27:05 (89/99) Constitución
-2026-11-14 21:27:05 [caché] Constitución (vigente)
-2026-11-14 21:27:05 (90/99) Ovalle
-2026-11-14 21:27:05 [caché] Ovalle (vigente)
-2026-11-14 21:27:05 (91/99) San Javier
-2026-11-14 21:27:05 [caché] San Javier (vigente)
-2026-11-14 21:27:05 (92/99) Arica
-2026-11-14 21:27:05 [caché] Arica (vigente)
-2026-11-14 21:27:05 (93/99) Limache
-2026-11-14 21:27:05 [caché] Limache (vigente)
-2026-11-14 21:27:06 (94/99) Quillota
-2026-11-14 21:27:06 [caché] Quillota (vigente)
-2026-11-14 21:27:06 (95/99) Molina
-2026-11-14 21:27:06 [caché] Molina (vigente)
-2026-11-14 21:27:06 (96/99) Los Ángeles
-2026-11-14 21:27:06 [caché] Los Ángeles (vigente)
-2026-11-14 21:27:06 (97/99) Angol
-2026-11-14 21:27:06 [caché] Angol (vigente)
-2026-11-14 21:27:06 (98/99) Vallenar
-2026-11-14 21:27:06 [caché] Vallenar (vigente)
-2026-11-14 21:27:06 (99/99) San Vicente
-2026-11-14 21:27:06 [caché] San Vicente (vigente)
-2026-11-14 21:27:06 Tiempo total: 0.1 min
-2026-11-14 21:27:06 Comunas con error (volver a ejecutar esta celda o revisar CONSULTA_ESPECIAL / CENTRO_URBANO): ['Punta Arenas']
-2026-11-14 21:27:06 FIN: 95494 elementos en 98 comunas
-2026-11-14 21:27:19 Guardado: datos_comunas/features_comunas.gpkg datos_comunas/features_comunas.csv datos_comunas/resumen_conteos.csv dataset/raw/dataset_comunas.csv
+2026-11-14 01:52:23 [ERROR] Penco: NameError: name 'imite' is not defined
+2026-11-14 01:52:23 (69/99) Padre Las Casas
+2026-11-14 01:52:26 [ERROR] Padre Las Casas: NameError: name 'imite' is not defined
+2026-11-14 01:52:26 (70/99) Chillán Viejo
+2026-11-14 01:52:30 [ERROR] Chillán Viejo: NameError: name 'imite' is not defined
+2026-11-14 01:52:30 (71/99) Punta Arenas
+2026-11-14 01:52:33 [ERROR] Punta Arenas: ValueError: Punta Arenas: área 35,653 km² (¿región/provincia?). Agregar una consulta en CONSULTA_ESPECIAL
+2026-11-14 01:52:33 (72/99) Rengo
+2026-11-14 01:52:37 [ERROR] Rengo: NameError: name 'imite' is not defined
+2026-11-14 01:52:37 (73/99) Coyhaique
+2026-11-14 01:52:41 [ERROR] Coyhaique: NameError: name 'imite' is not defined
+2026-11-14 01:52:41 (74/99) Valdivia
+2026-11-14 01:52:44 [ERROR] Valdivia: NameError: name 'imite' is not defined
+2026-11-14 01:52:44 (75/99) La Calera
+2026-11-14 01:52:46 [ERROR] La Calera: NameError: name 'imite' is not defined
+2026-11-14 01:52:46 (76/99) Calama
+2026-11-14 01:52:49 [ERROR] Calama: NameError: name 'imite' is not defined
+2026-11-14 01:52:49 (77/99) Curicó
+2026-11-14 01:52:53 [ERROR] Curicó: NameError: name 'imite' is not defined
+2026-11-14 01:52:53 (78/99) Los Andes
+2026-11-14 01:52:56 [ERROR] Los Andes: NameError: name 'imite' is not defined
+2026-11-14 01:52:56 (79/99) San Felipe
+2026-11-14 01:52:59 [ERROR] San Felipe: NameError: name 'imite' is not defined
+2026-11-14 01:52:59 (80/99) Antofagasta
+2026-11-14 01:53:03 [ERROR] Antofagasta: NameError: name 'imite' is not defined
+2026-11-14 01:53:03 (81/99) Copiapó
+2026-11-14 01:53:07 [ERROR] Copiapó: NameError: name 'imite' is not defined
+2026-11-14 01:53:07 (82/99) Villarrica
+2026-11-14 01:53:10 [ERROR] Villarrica: NameError: name 'imite' is not defined
+2026-11-14 01:53:10 (83/99) Linares
+2026-11-14 01:55:11 99 comunas: 60 con caché vigente, 39 por descargar
+2026-11-14 01:55:11    pendiente: Valparaíso (sin caché)
+2026-11-14 01:55:11    pendiente: Hualpén (sin caché)
+2026-11-14 01:55:11    pendiente: Puerto Montt (sin caché)
+2026-11-14 01:55:11    pendiente: Lota (sin caché)
+2026-11-14 01:55:11    pendiente: Tomé (sin caché)
+2026-11-14 01:55:11    pendiente: Alto Hospicio (sin caché)
+2026-11-14 01:55:11    pendiente: Coquimbo (sin caché)
+2026-11-14 01:55:11    pendiente: Penco (sin caché)
+2026-11-14 01:55:11    pendiente: Padre Las Casas (sin caché)
+2026-11-14 01:55:11    pendiente: Chillán Viejo (sin caché)
+2026-11-14 01:55:11    pendiente: Punta Arenas (sin caché)
+2026-11-14 01:55:11    pendiente: Rengo (sin caché)
+2026-11-14 01:55:11    pendiente: Coyhaique (sin caché)
+2026-11-14 01:55:11    pendiente: Valdivia (sin caché)
+2026-11-14 01:55:11    pendiente: La Calera (sin caché)
+2026-11-14 01:55:11    pendiente: Calama (sin caché)
+2026-11-14 01:55:11    pendiente: Curicó (sin caché)
+2026-11-14 01:55:11    pendiente: Los Andes (sin caché)
+2026-11-14 01:55:11    pendiente: San Felipe (sin caché)
+2026-11-14 01:55:11    pendiente: Antofagasta (sin caché)
+2026-11-14 01:55:11    pendiente: Copiapó (sin caché)
+2026-11-14 01:55:11    pendiente: Villarrica (sin caché)
+2026-11-14 01:55:11    pendiente: Linares (sin caché)
+2026-11-14 01:55:11    pendiente: Castro (sin caché)
+2026-11-14 01:55:11    pendiente: San Fernando (sin caché)
+2026-11-14 01:55:11    pendiente: Osorno (sin caché)
+2026-11-14 01:55:11    pendiente: San Antonio (sin caché)
+2026-11-14 01:55:11    pendiente: San Carlos (sin caché)
+2026-11-14 01:55:11    pendiente: Constitución (sin caché)
+2026-11-14 01:55:11    pendiente: Ovalle (sin caché)
+2026-11-14 01:55:11    pendiente: San Javier (sin caché)
+2026-11-14 01:55:11    pendiente: Arica (sin caché)
+2026-11-14 01:55:11    pendiente: Limache (sin caché)
+2026-11-14 01:55:11    pendiente: Quillota (sin caché)
+2026-11-14 01:55:11    pendiente: Molina (sin caché)
+2026-11-14 01:55:11    pendiente: Los Ángeles (sin caché)
+2026-11-14 01:55:11    pendiente: Angol (sin caché)
+2026-11-14 01:55:11    pendiente: Vallenar (sin caché)
+2026-11-14 01:55:11    pendiente: San Vicente (sin caché)
+2026-11-14 01:55:11 (1/99) Las Condes
+2026-11-14 01:55:11 [caché] Las Condes (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 01:55:11 (2/99) Vitacura
+2026-11-14 01:55:11 [caché] Vitacura (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 01:55:11 (3/99) Providencia
+2026-11-14 01:55:11 [caché] Providencia (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 01:55:11 (4/99) Ñuñoa
+2026-11-14 01:55:11 [caché] Ñuñoa (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 01:55:11 (5/99) Lo Barnechea
+2026-11-14 01:55:11 [caché] Lo Barnechea (vigente)
+2026-11-14 01:55:11 (6/99) La Reina
+2026-11-14 01:55:11 [caché] La Reina (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 01:55:11 (7/99) Santiago
+2026-11-14 01:55:11 [caché] Santiago (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 01:55:11 (8/99) San Miguel
+2026-11-14 01:55:11 [caché] San Miguel (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 01:55:11 (9/99) Huechuraba
+2026-11-14 01:55:11 [caché] Huechuraba (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 01:55:11 (10/99) Colina
+2026-11-14 01:55:11 [caché] Colina (vigente)
+2026-11-14 01:55:11 (11/99) Maipú
+2026-11-14 01:55:11 [caché] Maipú (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 01:55:11 (12/99) Peñalolén
+2026-11-14 01:55:11 [caché] Peñalolén (caché antigua sin firma; se asume la misma configuración)
+2026-11-14 01:55:11 (13/99) Independencia
+2026-11-14 01:55:11 [caché] Independencia (vigente)
+2026-11-14 01:55:11 (14/99) La Cisterna
+2026-11-14 01:55:11 [caché] La Cisterna (vigente)
+2026-11-14 01:55:11 (15/99) Recoleta
+2026-11-14 01:55:11 [caché] Recoleta (vigente)
+2026-11-14 01:55:11 (16/99) Estación Central
+2026-11-14 01:55:11 [caché] Estación Central (vigente)
+2026-11-14 01:55:11 (17/99) Macul
+2026-11-14 01:55:11 [caché] Macul (vigente)
+2026-11-14 01:55:11 (18/99) La Florida
+2026-11-14 01:55:11 [caché] La Florida (vigente)
+2026-11-14 01:55:11 (19/99) Pudahuel
+2026-11-14 01:55:11 [caché] Pudahuel (vigente)
+2026-11-14 01:55:11 (20/99) Cerrillos
+2026-11-14 01:55:11 [caché] Cerrillos (vigente)
+2026-11-14 01:55:11 (21/99) Quinta Normal
+2026-11-14 01:55:11 [caché] Quinta Normal (vigente)
+2026-11-14 01:55:11 (22/99) San Joaquín
+2026-11-14 01:55:12 [caché] San Joaquín (vigente)
+2026-11-14 01:55:12 (23/99) Peñaflor
+2026-11-14 01:55:12 [caché] Peñaflor (vigente)
+2026-11-14 01:55:12 (24/99) Quilicura
+2026-11-14 01:55:12 [caché] Quilicura (vigente)
+2026-11-14 01:55:12 (25/99) Puente Alto
+2026-11-14 01:55:12 [caché] Puente Alto (vigente)
+2026-11-14 01:55:12 (26/99) Lampa
+2026-11-14 01:55:12 [caché] Lampa (vigente)
+2026-11-14 01:55:12 (27/99) Renca
+2026-11-14 01:55:12 [caché] Renca (vigente)
+2026-11-14 01:55:12 (28/99) Buin
+2026-11-14 01:55:12 [caché] Buin (vigente)
+2026-11-14 01:55:12 (29/99) San Bernardo
+2026-11-14 01:55:12 [caché] San Bernardo (vigente)
+2026-11-14 01:55:12 (30/99) Paine
+2026-11-14 01:55:12 [caché] Paine (vigente)
+2026-11-14 01:55:12 (31/99) Conchalí
+2026-11-14 01:55:12 [caché] Conchalí (vigente)
+2026-11-14 01:55:12 (32/99) Lo Prado
+2026-11-14 01:55:12 [caché] Lo Prado (vigente)
+2026-11-14 01:55:12 (33/99) Padre Hurtado
+2026-11-14 01:55:12 [caché] Padre Hurtado (vigente)
+2026-11-14 01:55:12 (34/99) Pedro Aguirre Cerda
+2026-11-14 01:55:12 [caché] Pedro Aguirre Cerda (vigente)
+2026-11-14 01:55:12 (35/99) La Granja
+2026-11-14 01:55:12 [caché] La Granja (vigente)
+2026-11-14 01:55:12 (36/99) El Bosque
+2026-11-14 01:55:12 [caché] El Bosque (vigente)
+2026-11-14 01:55:12 (37/99) La Pintana
+2026-11-14 01:55:12 [caché] La Pintana (vigente)
+2026-11-14 01:55:12 (38/99) Melipilla
+2026-11-14 01:55:12 [caché] Melipilla (vigente)
+2026-11-14 01:55:12 (39/99) Lo Espejo
+2026-11-14 01:55:12 [caché] Lo Espejo (vigente)
+2026-11-14 01:55:12 (40/99) San Ramón
+2026-11-14 01:55:12 [caché] San Ramón (vigente)
+2026-11-14 01:55:12 (41/99) Cerro Navia
+2026-11-14 01:55:12 [caché] Cerro Navia (vigente)
+2026-11-14 01:55:12 (42/99) Talagante
+2026-11-14 01:55:12 [caché] Talagante (vigente)
+2026-11-14 01:55:12 (43/99) Concón
+2026-11-14 01:55:12 [caché] Concón (vigente)
+2026-11-14 01:55:12 (44/99) Concepción
+2026-11-14 01:55:12 [caché] Concepción (vigente)
+2026-11-14 01:55:12 (45/99) Machalí
+2026-11-14 01:55:12 [caché] Machalí (vigente)
+2026-11-14 01:55:12 (46/99) Chiguayante
+2026-11-14 01:55:12 [caché] Chiguayante (vigente)
+2026-11-14 01:55:12 (47/99) Viña del Mar
+2026-11-14 01:55:12 [caché] Viña del Mar (vigente)
+2026-11-14 01:55:12 (48/99) Rancagua
+2026-11-14 01:55:12 [caché] Rancagua (vigente)
+2026-11-14 01:55:12 (49/99) San Pedro de la Paz
+2026-11-14 01:55:12 [caché] San Pedro de la Paz (vigente)
+2026-11-14 01:55:12 (50/99) Maule
+2026-11-14 01:55:12 [caché] Maule (vigente)
+2026-11-14 01:55:12 (51/99) Valparaíso
+2026-11-14 01:55:39 [ok] Valparaíso: 1734 elementos (3 duplicados eliminados), 317.3 km², 27s
+2026-11-14 01:55:44 (52/99) Puerto Varas
+2026-11-14 01:55:44 [caché] Puerto Varas (vigente)
+2026-11-14 01:55:44 (53/99) Temuco
+2026-11-14 01:55:44 [caché] Temuco (vigente)
+2026-11-14 01:55:44 (54/99) Chillán
+2026-11-14 01:55:44 [caché] Chillán (vigente)
+2026-11-14 01:55:44 (55/99) Villa Alemana
+2026-11-14 01:55:44 [caché] Villa Alemana (vigente)
+2026-11-14 01:55:44 (56/99) Talca
+2026-11-14 01:55:44 [caché] Talca (vigente)
+2026-11-14 01:55:44 (57/99) Coronel
+2026-11-14 01:55:44 [caché] Coronel (vigente)
+2026-11-14 01:55:44 (58/99) Iquique
+2026-11-14 01:55:44 [caché] Iquique (vigente)
+2026-11-14 01:55:44 (59/99) Quilpué
+2026-11-14 01:55:44 [caché] Quilpué (vigente)
+2026-11-14 01:55:44 (60/99) Talcahuano
+2026-11-14 01:55:44 [caché] Talcahuano (vigente)
+2026-11-14 01:55:44 (61/99) La Serena
+2026-11-14 01:55:44 [caché] La Serena (vigente)
+2026-11-14 01:55:44 (62/99) Hualpén
+2026-11-14 01:56:14 [ok] Hualpén: 830 elementos (0 duplicados eliminados), 53.9 km², 30s
+2026-11-14 01:56:19 (63/99) Puerto Montt
+2026-11-14 02:04:13 [ok] Puerto Montt: 2031 elementos (3 duplicados eliminados), 293.8 km² (zona urbana), 474s
+2026-11-14 02:04:18 (64/99) Lota
+2026-11-14 02:04:41 [ok] Lota: 123 elementos (0 duplicados eliminados), 115.8 km², 23s
+2026-11-14 02:04:46 (65/99) Tomé
+2026-11-14 02:05:08 [ok] Tomé: 252 elementos (1 duplicados eliminados), 495.8 km², 21s
+2026-11-14 02:05:13 (66/99) Alto Hospicio
+2026-11-14 02:12:52 [ok] Alto Hospicio: 349 elementos (2 duplicados eliminados), 569.2 km², 459s
+2026-11-14 02:12:57 (67/99) Coquimbo
+2026-11-14 02:15:20 [ok] Coquimbo: 1441 elementos (1 duplicados eliminados), 121.4 km² (zona urbana), 143s
+2026-11-14 02:15:25 (68/99) Penco
+2026-11-14 02:21:36 [ok] Penco: 455 elementos (3 duplicados eliminados), 108.0 km², 371s
+2026-11-14 02:21:41 (69/99) Padre Las Casas
+2026-11-14 02:22:10 [ok] Padre Las Casas: 598 elementos (0 duplicados eliminados), 464.7 km², 28s
+2026-11-14 02:22:15 (70/99) Chillán Viejo
+2026-11-14 02:22:49 [ok] Chillán Viejo: 373 elementos (0 duplicados eliminados), 263.7 km², 34s
+2026-11-14 02:22:54 (71/99) Punta Arenas
+2026-11-14 02:22:55 [ERROR] Punta Arenas: ValueError: Punta Arenas: área 35,653 km² (¿región/provincia?). Agregar una consulta en CONSULTA_ESPECIAL
+2026-11-14 02:22:55 (72/99) Rengo
+2026-11-14 02:23:29 [ok] Rengo: 493 elementos (1 duplicados eliminados), 584.5 km², 34s
+2026-11-14 02:23:34 (73/99) Coyhaique
+2026-11-14 02:23:56 [ok] Coyhaique: 371 elementos (1 duplicados eliminados), 300.2 km² (zona urbana), 22s
+2026-11-14 02:24:01 (74/99) Valdivia
+2026-11-14 02:26:14 [ok] Valdivia: 1553 elementos (3 duplicados eliminados), 292.6 km² (zona urbana), 133s
+2026-11-14 02:26:19 (75/99) La Calera
+2026-11-14 02:26:44 [ok] La Calera: 233 elementos (0 duplicados eliminados), 60.3 km², 25s
+2026-11-14 02:26:49 (76/99) Calama
+2026-11-14 02:27:27 [ok] Calama: 708 elementos (2 duplicados eliminados), 313.7 km² (zona urbana), 38s
+2026-11-14 02:27:32 (77/99) Curicó
+2026-11-14 02:27:53 [ok] Curicó: 870 elementos (3 duplicados eliminados), 192.8 km² (zona urbana), 21s
+2026-11-14 02:27:58 (78/99) Los Andes
+2026-11-14 02:30:17 [ok] Los Andes: 241 elementos (0 duplicados eliminados), 50.9 km² (zona urbana), 139s
+2026-11-14 02:30:22 (79/99) San Felipe
+2026-11-14 02:31:45 [ok] San Felipe: 219 elementos (3 duplicados eliminados), 182.2 km², 83s
+2026-11-14 02:31:50 (80/99) Antofagasta
+2026-11-14 02:32:20 [ok] Antofagasta: 1629 elementos (5 duplicados eliminados), 180.7 km² (zona urbana), 30s
+2026-11-14 02:32:25 (81/99) Copiapó
+2026-11-14 02:35:33 [ok] Copiapó: 794 elementos (3 duplicados eliminados), 308.1 km² (zona urbana), 189s
+2026-11-14 02:35:38 (82/99) Villarrica
+2026-11-14 02:38:38 [ok] Villarrica: 365 elementos (2 duplicados eliminados), 313.1 km² (zona urbana), 179s
+2026-11-14 02:38:43 (83/99) Linares
+2026-11-14 02:39:10 [ok] Linares: 679 elementos (0 duplicados eliminados), 221.1 km² (zona urbana), 27s
+2026-11-14 02:39:15 (84/99) Castro
+2026-11-14 02:39:37 [ok] Castro: 461 elementos (2 duplicados eliminados), 722.7 km², 22s
+2026-11-14 02:39:42 (85/99) San Fernando
+2026-11-14 02:40:06 [ok] San Fernando: 384 elementos (2 duplicados eliminados), 163.6 km² (zona urbana), 24s
+2026-11-14 02:40:11 (86/99) Osorno
+2026-11-14 02:40:34 [ok] Osorno: 910 elementos (1 duplicados eliminados), 286.1 km² (zona urbana), 23s
+2026-11-14 02:40:39 (87/99) San Antonio
+2026-11-14 02:44:45 [ok] San Antonio: 389 elementos (0 duplicados eliminados), 408.3 km², 246s
+2026-11-14 02:44:50 (88/99) San Carlos
+2026-11-14 02:47:10 [ok] San Carlos: 359 elementos (0 duplicados eliminados), 302.4 km² (zona urbana), 140s
+2026-11-14 02:47:15 (89/99) Constitución
+2026-11-14 02:47:46 [ok] Constitución: 274 elementos (2 duplicados eliminados), 194.4 km² (zona urbana), 31s
+2026-11-14 02:47:51 (90/99) Ovalle
+2026-11-14 02:48:22 [ok] Ovalle: 492 elementos (1 duplicados eliminados), 313.7 km² (zona urbana), 30s
+2026-11-14 02:48:27 (91/99) San Javier
+2026-11-14 02:48:56 [ok] San Javier: 258 elementos (1 duplicados eliminados), 178.9 km² (zona urbana), 30s
+2026-11-14 02:49:01 (92/99) Arica
+2026-11-14 02:53:24 [ok] Arica: 1095 elementos (3 duplicados eliminados), 177.1 km² (zona urbana), 262s
+2026-11-14 02:53:29 (93/99) Limache
+2026-11-14 02:54:00 [ok] Limache: 499 elementos (2 duplicados eliminados), 294.5 km², 32s
+2026-11-14 02:54:05 (94/99) Quillota
+2026-11-14 02:54:39 [ok] Quillota: 443 elementos (0 duplicados eliminados), 300.7 km², 34s
+2026-11-14 02:54:44 (95/99) Molina
+2026-11-14 02:55:17 [ok] Molina: 242 elementos (0 duplicados eliminados), 186.9 km² (zona urbana), 33s
+2026-11-14 02:55:22 (96/99) Los Ángeles
+2026-11-14 03:02:14 [ok] Los Ángeles: 908 elementos (1 duplicados eliminados), 313.7 km² (zona urbana), 412s
+2026-11-14 03:02:19 (97/99) Angol
+2026-11-14 03:08:05 [ok] Angol: 312 elementos (1 duplicados eliminados), 301.6 km² (zona urbana), 345s
+2026-11-14 03:08:10 (98/99) Vallenar
+2026-11-14 03:10:27 [ok] Vallenar: 205 elementos (2 duplicados eliminados), 313.7 km² (zona urbana), 138s
+2026-11-14 03:10:32 (99/99) San Vicente
+2026-11-14 03:10:36    [REVISAR] 'San Vicente' se geocodificó como 'San Vicente de Tagua Tagua, Provincia de Cachapoal, O'Higgins Region, 2970000, Chile'
+2026-11-14 03:10:54 [ok] San Vicente: 582 elementos (1 duplicados eliminados), 484.1 km², 21s
+2026-11-14 03:10:54 Tiempo total: 75.7 min
+2026-11-14 03:10:54 Comunas con error (volver a ejecutar esta celda o revisar CONSULTA_ESPECIAL / CENTRO_URBANO): ['Punta Arenas']
+2026-11-14 03:10:54 FIN: 95494 elementos en 98 comunas
